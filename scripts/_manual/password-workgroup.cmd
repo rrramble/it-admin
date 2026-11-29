@@ -22,7 +22,7 @@ if !errorLevel! neq 0 (
 )
 
 :: Configuration Variables
-set "MIN_PASSWORD_LENGTH=6"
+set "MIN_PASSWORD_LENGTH=4"
 set "SEC_CONFIG_IN=%TEMP%\sec_config_in.inf"
 set "SEC_CONFIG_OUT=%TEMP%\sec_config_out.inf"
 set "SEC_DB=%TEMP%\sec_tmp.sdb"

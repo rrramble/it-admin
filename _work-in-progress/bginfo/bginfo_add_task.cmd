@@ -1,3 +1,5 @@
+:: Adds Scheduled task to run a program on users login
+
 SET "APP_PATH=C:\Program Files\_BgInfo\BgInfo64.exe"
 SET "CONFIG_PATH=C:\Program Files\_BgInfo\setup.bgi"
 
